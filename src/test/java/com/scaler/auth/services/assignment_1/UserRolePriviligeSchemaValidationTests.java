@@ -1,4 +1,4 @@
-package com.scaler.auth.assignment_1;
+package com.scaler.auth.services.assignment_1;
 
 
 import org.junit.jupiter.api.Test;

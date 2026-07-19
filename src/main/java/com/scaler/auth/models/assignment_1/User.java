@@ -1,48 +1,37 @@
 package com.scaler.auth.models.assignment_1;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
-import org.hibernate.annotations.Fetch;
-import org.hibernate.annotations.FetchMode;
 
-import java.util.List;
+import java.util.Collection;
 
-@Entity
-@Getter
+@Entity(name = "users_")
 @Setter
-@Table(name = "users_")
-public class UserModelAssignment1 {
+@Getter
+public class User {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
 
     private String firstName;
-
     private String lastName;
-
-    private String password;
-
     private String email;
+    private String password;
+    private boolean enabled;
+    private boolean tokenExpired;
 
-    private Boolean enabled;
-
-    private Boolean tokenExpired;
-
-//    @ManyToOne
-//    @JoinColumn(name = "role_id")
-//    private RoleAssignment1 role;
-
-    @ManyToMany(fetch = FetchType.LAZY)
+    @ManyToMany
     @JoinTable(
-            name = "users_roles_",
-            joinColumns = @JoinColumn(name = "user_id"),
-            inverseJoinColumns = @JoinColumn(name = "role_id")
-    )
-    @Fetch(FetchMode.SUBSELECT)
-    private List<RoleAssignment1> roles;
-
+            name = "users_roles",
+            joinColumns = @JoinColumn(
+                    name = "user_id", referencedColumnName = "id"),
+            inverseJoinColumns = @JoinColumn(
+                    name = "role_id", referencedColumnName = "id"))
+    @JsonManagedReference
+    private Collection<Role> roles;
 }
 
 /**
