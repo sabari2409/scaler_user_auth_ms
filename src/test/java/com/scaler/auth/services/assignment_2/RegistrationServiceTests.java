@@ -1,11 +1,12 @@
 package com.scaler.auth.services.assignment_2;
 
-import com.scaler.auth.dto.assignment_2.UserDto;
-import com.scaler.auth.exceptions.EmailExistsException;
-import com.scaler.auth.models.assignment_1.Role;
-import com.scaler.auth.models.assignment_1.User;
-import com.scaler.auth.repo.assignment_2.RoleRepository;
-import com.scaler.auth.repo.assignment_2.UserRepository;
+import com.scaler.auth.assignments_practice.assignment_2.UserDto;
+import com.scaler.auth.assignments_practice.exceptions.EmailExistsException;
+import com.scaler.auth.security.models.Role;
+import com.scaler.auth.security.models.User;
+import com.scaler.auth.assignments_practice.assignment_2.RoleRepository;
+import com.scaler.auth.assignments_practice.assignment_2.UserRepository;
+import com.scaler.auth.assignments_practice.services.assignment_2.RegistrationService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

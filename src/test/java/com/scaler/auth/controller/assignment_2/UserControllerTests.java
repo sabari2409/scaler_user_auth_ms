@@ -1,10 +1,10 @@
 package com.scaler.auth.controller.assignment_2;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.scaler.auth.controller.assginment_2.RegistrationController;
-import com.scaler.auth.dto.assignment_2.UserDto;
-import com.scaler.auth.models.assignment_1.User;
-import com.scaler.auth.services.assignment_2.IRegistrationService;
+import com.scaler.auth.assignments_practice.assginment_2.RegistrationController;
+import com.scaler.auth.assignments_practice.assignment_2.UserDto;
+import com.scaler.auth.security.models.User;
+import com.scaler.auth.assignments_practice.services.assignment_2.IRegistrationService;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
 import org.springframework.beans.factory.annotation.Autowired;

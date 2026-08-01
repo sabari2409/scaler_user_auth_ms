@@ -1,10 +1,10 @@
 package com.scaler.auth.components;
 
-import com.scaler.auth.components.assignment_2.SetupDataLoader;
-import com.scaler.auth.models.assignment_1.Privilege;
-import com.scaler.auth.models.assignment_1.Role;
-import com.scaler.auth.repo.assignment_2.PrivilegeRepository;
-import com.scaler.auth.repo.assignment_2.RoleRepository;
+import com.scaler.auth.assignments_practice.assignment_2.SetupDataLoader;
+import com.scaler.auth.security.models.Privilege;
+import com.scaler.auth.security.models.Role;
+import com.scaler.auth.assignments_practice.assignment_2.PrivilegeRepository;
+import com.scaler.auth.assignments_practice.assignment_2.RoleRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentCaptor;
